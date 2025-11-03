@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio de Automatización</title>
+    <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+    <nav class="navbar">
+        <ul class="nav-links">
+            <li><a href="#" onclick="mostrarContenido('inicio')">Inicio</a></li>
+            
+            <li class="dropdown">
+                <a href="javascript:void(0);" class="dropbtn" onclick="toggleDropdown()">
+                    Proyectos &#9662;
+                </a>
+                <ul class="dropdown-content" id="myDropdown">
+                    <li><a href="#" onclick="mostrarContenido('semana1')">Semana 1</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana2')">Semana 2</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana3')">Semana 3</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana4')">Semana 4</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana5')">Semana 5</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana6')">Semana 6</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana7')">Semana 7</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana8')">Semana 8</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana9')">Semana 9</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana10')">Semana 10</a></li>
+                    <li><a href="#" onclick="mostrarContenido('semana11')">Semana 11</a></li>
+                </ul>
+            </li>
+            
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        
+        <div id="contenido-inicio" class="content-view">
+            <section id="inicio" class="seccion-inicio">
+                
+                <div class="hero">
+                    <h1>Mi Portafolio de Automatización</h1>
+                    <p>Bienvenido a mis avances semanales. Aquí documento mi aprendizaje en control de PLC, sensores y más.</p>
+                </div>
+
+                <h2>Proyectos Destacados</h2>
+                
+                <div class="proyecto-grid">
+                    
+                    <a href="#" onclick="mostrarContenido('semana1'); return false;" class="proyecto-card">
+                        <img src="https://via.placeholder.com/400x250.png?text=Pick-to-Light+System" alt="Proyecto Pick-to-Light">
+                        <div class="card-content">
+                            <h3>Semana 1: Detección y Pick-to-Light</h3> 
+                            <p>Análisis de problemas operativos y la elección del sistema **Pick-to-Light** como solución de automatización. **¡Haz clic para ver el detalle!**</p>
+                        </div>
+                    </a>
+                    
+                    <a href="#" onclick="mostrarContenido('semana2'); return false;" class="proyecto-card">
+                        <img src="https://via.placeholder.com/400x250.png?text=Imagen+Semana+2" alt="Proyecto Semana 2">
+                        <div class="card-content">
+                            <h3>Semana 2: Sensores</h3>
+                            <p>Conexión de sensores inductivos y capacitivos a un módulo de entrada digital.</p>
+                        </div>
+                    </a>
+
+                    <a href="#" onclick="mostrarContenido('semana3'); return false;" class="proyecto-card">
+                        <img src="https://via.placeholder.com/400x250.png?text=Imagen+Semana+3" alt="Proyecto Semana 3">
+                        <div class="card-content">
+                            <h3>Semana 3: Control de Motores</h3>
+                            <p>Implementación de un arranque directo y un inversor de giro para un motor trifásico.</p>
+                        </div>
+                    </a>
+
+                </div>
+            </section>
+        </div>
+
+
+        <div id="contenido-detalles" class="content-view hidden-view">
+            <section id="proyectos-detalles" class="seccion-proyectos">
+                <article id="semana1" class="semana-detalle single-view">
+                    <h3>Semana 1: Detección de Problemas y Sistema Pick-to-Light 💡</h3>
+                    
+                    <p>La primera semana se centró en la fase crucial de **detección de problemas** en entornos de producción. Identificamos un área con alta tasa de error humano y baja eficiencia en el proceso de preparación de pedidos (picking). Como resultado del análisis, seleccionamos el sistema **Pick-to-Light** como la solución óptima de automatización.</p>
+                    
+                    <p>Este sistema utiliza señales luminosas para guiar al operario de manera rápida e intuitiva, asegurando la precisión de las órdenes y minimizando los errores. Los objetivos principales de este proyecto son la **reducción del tiempo de ciclo** y el **aumento de la precisión** al 99%.</p>
+                    
+                    <h4>Evidencia Visual del Sistema Propuesto:</h4>
+                    <p>En este espacio, puedes incluir una imagen grande o un diagrama de flujo de tu solución:</p>
+                    <img src="https://via.placeholder.com/800x400.png?text=Diagrama+o+Foto+del+Sistema+Pick-to-Light" alt="Diagrama Pick-to-Light" style="width: 100%; border-radius: 8px; margin-top: 15px;">
+                    
+                    <p>Seguimos investigando los componentes PLC necesarios para la interfaz.</p>
+                </article>
+
+                <article id="semana2" class="semana-detalle single-view hidden-view">
+                    <h3>Semana 2: Sensores y Primeros Esquemas</h3>
+                    <p>Detalles completos de la semana 2. El proyecto consistió en la selección y el estudio de los sensores que usaríamos para la detección de cajas y la confirmación de la toma.</p>
+                </article>
+
+                <article id="semana3" class="semana-detalle single-view hidden-view">
+                    <h3>Semana 3: Control de Motores y Transportadores</h3>
+                    <p>Detalles completos de la semana 3. Se realizó el diagrama de fuerza y mando para el control de los motores de los transportadores, utilizando contactores y relés térmicos.</p>
+                </article>
+
+                </section>
+        </div>
+
+        <section id="contacto" class="seccion-contacto">
+            <h2>Contacto</h2>
+            <p>Puedes contactarme en mi correo@ejemplo.com o en mis redes.</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

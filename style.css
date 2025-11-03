@@ -1,0 +1,203 @@
+:root {
+
+    --color-primario: #0056b3; 
+    --color-secundario: #003366; 
+    --color-fondo: #f8f9fa;     
+    --color-tarjeta: #ffffff;   
+    --color-texto: #212529;     
+    --color-texto-sec: #6c757d; 
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.08);
+    --sombra-fuerte: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.hidden-view {
+    display: none !important;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--color-fondo);
+}
+
+html {
+    scroll-behavior: smooth; 
+}
+main {
+    padding-top: 70px; 
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+}
+
+h2 {
+    color: var(--color-primario);
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 10px;
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+h4 {
+    color: var(--color-primario);
+    margin-top: 30px;
+}
+
+
+.navbar {
+    background: linear-gradient(90deg, var(--color-secundario), var(--color-primario));
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-links {
+    list-style-type: none;
+    margin: 0;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-links li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 20px 25px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links li a:hover, .dropbtn:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: var(--color-tarjeta);
+    min-width: 200px;
+    box-shadow: var(--sombra-fuerte);
+    z-index: 1;
+    border-radius: 8px;
+    overflow: hidden;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.dropdown-content a {
+    color: var(--color-texto);
+    padding: 14px 20px;
+    text-decoration: none;
+    display: block;
+    text-align: left;
+    transition: background-color 0.2s ease;
+}
+
+.dropdown-content a:hover {
+    background-color: #f1f1f1;
+    color: var(--color-primario);
+}
+
+.show {
+    display: block;
+}
+
+
+.seccion-inicio {
+    padding: 30px 8%;
+}
+
+.hero {
+    background: var(--color-primario);
+    color: white;
+    padding: 50px 30px;
+    text-align: center;
+    border-radius: 12px;
+    margin-bottom: 40px;
+    box-shadow: var(--sombra-suave);
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+.proyecto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.proyecto-card {
+    background-color: var(--color-tarjeta);
+    border-radius: 12px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--color-texto);
+    box-shadow: var(--sombra-suave);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proyecto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--sombra-fuerte);
+}
+
+.proyecto-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px 25px;
+}
+
+
+.seccion-proyectos {
+    padding: 30px 8%;
+}
+
+.semana-detalle {
+    background-color: var(--color-tarjeta);
+    padding: 30px 40px;
+    margin-bottom: 40px;
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+}
+
+.semana-detalle h3 {
+    color: var(--color-primario);
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+.semana-detalle p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #343a40;
+}
+
+
+.seccion-contacto {
+    padding: 50px 8%;
+    background-color: var(--color-texto);
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.seccion-contacto h2 {
+    color: white;
+    border-color: var(--color-primario);
+}
